@@ -227,6 +227,16 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 footer nav { display: flex; flex-wrap: wrap; gap: 20px; }
 footer a { text-decoration: none; }
 footer a:hover { color: var(--red); }
+
+/* On stage: event photos and videos */
+.media-videos { display: grid; gap: 24px; margin-top: 40px; }
+@media (min-width: 820px) { .media-videos { grid-template-columns: 1fr 1fr; } }
+.media-grid { display: grid; gap: 20px; margin-top: 32px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+#media figure { margin: 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; }
+#media video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+#media .media-grid img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+#media figcaption { padding: 12px 14px; font-size: var(--step--1); color: var(--muted); display: grid; gap: 4px; }
+#media figcaption b { color: var(--ink); font-size: var(--step-0); font-family: var(--font-display); }
 </style>
 <!--lang-switch--><style id="lang-switch-css">.lang-switch{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:36px;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:14px;font-weight:600;line-height:1;text-decoration:none;white-space:nowrap;opacity:.85}.lang-switch:hover{opacity:1}html[lang^="zh"] body{word-break:normal;line-break:strict}html[lang^="zh"] .eyebrow,html[lang^="zh"] small{letter-spacing:.04em}.masthead .wrap{justify-content:flex-start}.masthead .wordmark{margin-right:auto}.masthead .lang-switch{color:var(--ink);font-family:inherit}</style><link rel="alternate" hreflang="en" href="https://www.batemanresearch.com/"><link rel="alternate" hreflang="zh-Hant" href="https://www.batemanresearch.com/zh/index.html"><link rel="alternate" hreflang="x-default" href="https://www.batemanresearch.com/"><!--/lang-switch--></head>
 <body>
@@ -244,6 +254,7 @@ footer a:hover { color: var(--red); }
       <a href="#coverage">Coverage</a>
       <a href="#approach">How we work</a>
       <a href="#speaking">Speaking</a>
+      <a href="#media">On stage</a>
       <a class="cta" href="#contact">Book a consultation</a>
     </nav><!--lang-switch--><a id="lang-switch" class="lang-switch" href="zh/index.html" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換至繁體中文">中文</a><!--/lang-switch-->
   </div>
@@ -413,6 +424,38 @@ footer a:hover { color: var(--red); }
         <p>Keynotes and executive briefings on where semiconductors, photonics and emerging technology are heading, and what it means for business.</p>
       </div>
       <a class="btn" href="http://brucebateman.com" target="_blank" rel="noopener">Visit the speaker site ↗</a>
+    </div>
+  </section>
+
+  <section class="band" id="media">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">On stage</p>
+        <h2>Bruce Bateman at events and in the studio.</h2>
+      </div>
+      <div class="media-videos">
+        <figure>
+          <video controls playsinline preload="none" poster="media/studio-interview-poster.jpg"><source src="media/studio-interview.mp4" type="video/mp4"></video>
+          <figcaption><b>Studio interview</b><span>A full-length studio interview with Bruce (about 23 minutes).</span></figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="none" poster="media/dell-storage-forum-poster.jpg"><source src="media/dell-storage-forum.mp4" type="video/mp4"></video>
+          <figcaption><b>Dell Storage Forum 2012, India — Efficient Network Connectivity</b><span>Full session, May 2012: “Get efficient network connectivity with Dell PowerConnect” (about 44 minutes).</span></figcaption>
+        </figure>
+      </div>
+      <div class="media-grid">
+          <figure><a href="media/semicon-taiwan-2014-techxpot-1.jpg" target="_blank" rel="noopener"><img src="media/semicon-taiwan-2014-techxpot-1.jpg" alt="TechXPOT stage — SEMICON Taiwan 2014, Taipei (4 Sep 2014)" loading="lazy" decoding="async"></a><figcaption>TechXPOT stage — SEMICON Taiwan 2014, Taipei (4 Sep 2014)</figcaption></figure>
+          <figure><a href="media/semicon-taiwan-2014-techxpot-2.jpg" target="_blank" rel="noopener"><img src="media/semicon-taiwan-2014-techxpot-2.jpg" alt="Wearables and vital-sign sensing — TechXPOT, SEMICON Taiwan 2014 (4 Sep 2014)" loading="lazy" decoding="async"></a><figcaption>Wearables and vital-sign sensing — TechXPOT, SEMICON Taiwan 2014 (4 Sep 2014)</figcaption></figure>
+          <figure><a href="media/semicon-taiwan-2014-techxpot-3.jpg" target="_blank" rel="noopener"><img src="media/semicon-taiwan-2014-techxpot-3.jpg" alt="Sensing on skin — TechXPOT, SEMICON Taiwan 2014 (4 Sep 2014)" loading="lazy" decoding="async"></a><figcaption>Sensing on skin — TechXPOT, SEMICON Taiwan 2014 (4 Sep 2014)</figcaption></figure>
+          <figure><a href="media/semicon-taiwan-2014-lectern.jpg" target="_blank" rel="noopener"><img src="media/semicon-taiwan-2014-lectern.jpg" alt="At the lectern — SEMICON Taiwan 2014 (4 Sep 2014)" loading="lazy" decoding="async"></a><figcaption>At the lectern — SEMICON Taiwan 2014 (4 Sep 2014)</figcaption></figure>
+          <figure><a href="media/semicon-taiwan-2014-techxpot-4.jpg" target="_blank" rel="noopener"><img src="media/semicon-taiwan-2014-techxpot-4.jpg" alt="Brainwave-scanning wearables — TechXPOT, SEMICON Taiwan 2014 (4 Sep 2014)" loading="lazy" decoding="async"></a><figcaption>Brainwave-scanning wearables — TechXPOT, SEMICON Taiwan 2014 (4 Sep 2014)</figcaption></figure>
+          <figure><a href="media/semicon-taiwan-2014-demo.jpg" target="_blank" rel="noopener"><img src="media/semicon-taiwan-2014-demo.jpg" alt="Live wearable demo — SEMICON Taiwan 2014 (4 Sep 2014)" loading="lazy" decoding="async"></a><figcaption>Live wearable demo — SEMICON Taiwan 2014 (4 Sep 2014)</figcaption></figure>
+          <figure><a href="media/gsma-taipei-smart-cities-iot-1.jpg" target="_blank" rel="noopener"><img src="media/gsma-taipei-smart-cities-iot-1.jpg" alt="GSMA Taipei — Smart Cities and IoT" loading="lazy" decoding="async"></a><figcaption>GSMA Taipei — Smart Cities and IoT</figcaption></figure>
+          <figure><a href="media/gsma-taipei-smart-cities-iot-2.jpg" target="_blank" rel="noopener"><img src="media/gsma-taipei-smart-cities-iot-2.jpg" alt="GSMA Taipei — Smart Cities and IoT" loading="lazy" decoding="async"></a><figcaption>GSMA Taipei — Smart Cities and IoT</figcaption></figure>
+          <figure><a href="media/gsma-taipei-smart-cities-iot-3.jpg" target="_blank" rel="noopener"><img src="media/gsma-taipei-smart-cities-iot-3.jpg" alt="At the GSMA podium" loading="lazy" decoding="async"></a><figcaption>At the GSMA podium</figcaption></figure>
+          <figure><a href="media/iot-maturity-model-talk.jpg" target="_blank" rel="noopener"><img src="media/iot-maturity-model-talk.jpg" alt="Presenting the IoT Maturity Model (IoTMM)" loading="lazy" decoding="async"></a><figcaption>Presenting the IoT Maturity Model (IoTMM)</figcaption></figure>
+          <figure><a href="media/panel-discussion.jpg" target="_blank" rel="noopener"><img src="media/panel-discussion.jpg" alt="Panel discussion" loading="lazy" decoding="async"></a><figcaption>Panel discussion</figcaption></figure>
+      </div>
     </div>
   </section>
 
