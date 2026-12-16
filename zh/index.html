@@ -227,6 +227,16 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 footer nav { display: flex; flex-wrap: wrap; gap: 20px; }
 footer a { text-decoration: none; }
 footer a:hover { color: var(--red); }
+
+/* On stage: event photos and videos */
+.media-videos { display: grid; gap: 24px; margin-top: 40px; }
+@media (min-width: 820px) { .media-videos { grid-template-columns: 1fr 1fr; } }
+.media-grid { display: grid; gap: 20px; margin-top: 32px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+#media figure { margin: 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; }
+#media video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+#media .media-grid img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+#media figcaption { padding: 12px 14px; font-size: var(--step--1); color: var(--muted); display: grid; gap: 4px; }
+#media figcaption b { color: var(--ink); font-size: var(--step-0); font-family: var(--font-display); }
 </style>
 <!--lang-switch--><style id="lang-switch-css">.lang-switch{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:36px;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:14px;font-weight:600;line-height:1;text-decoration:none;white-space:nowrap;opacity:.85}.lang-switch:hover{opacity:1}html[lang^="zh"] body{word-break:normal;line-break:strict}html[lang^="zh"] .eyebrow,html[lang^="zh"] small{letter-spacing:.04em}.masthead .wrap{justify-content:flex-start}.masthead .wordmark{margin-right:auto}.masthead .lang-switch{color:var(--ink);font-family:inherit}</style><link rel="alternate" hreflang="en" href="https://www.batemanresearch.com/"><link rel="alternate" hreflang="zh-Hant" href="https://www.batemanresearch.com/zh/index.html"><link rel="alternate" hreflang="x-default" href="https://www.batemanresearch.com/"><!--/lang-switch--></head>
 <body>
@@ -240,6 +250,7 @@ footer a:hover { color: var(--red); }
 <a href="#coverage">研究範疇</a>
 <a href="#approach">合作方式</a>
 <a href="#speaking">演講邀約</a>
+<a href="#media">講台風采</a>
 <a class="cta" href="#contact">預約諮詢</a>
 </nav><!--lang-switch--><a id="lang-switch" class="lang-switch" href="../index.html" hreflang="en" lang="en" aria-label="Switch to English">EN</a><!--/lang-switch-->
 </div>
@@ -402,6 +413,37 @@ footer a:hover { color: var(--red); }
 <p>專題演講與高階主管簡報，剖析半導體、光子與新興技術的走向，以及對企業的影響。</p>
 </div>
 <a class="btn" href="http://brucebateman.com" rel="noopener" target="_blank">前往演講網站 ↗</a>
+</div>
+</section>
+<section class="band" id="media">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow">講台風采</p>
+<h2>Bruce Bateman 的活動演講與攝影棚專訪。</h2>
+</div>
+<div class="media-videos">
+<figure>
+<video controls="" playsinline="" poster="../media/studio-interview-poster.jpg" preload="none"><source src="../media/studio-interview.mp4" type="video/mp4"/></video>
+<figcaption><b>攝影棚專訪</b><span>Bruce 的完整攝影棚專訪（約 23 分鐘）。</span></figcaption>
+</figure>
+<figure>
+<video controls="" playsinline="" poster="../media/dell-storage-forum-poster.jpg" preload="none"><source src="../media/dell-storage-forum.mp4" type="video/mp4"/></video>
+<figcaption><b>Dell Storage Forum 2012，印度 — 高效網路連線</b><span>完整場次，2012 年 5 月：「Get efficient network connectivity with Dell PowerConnect」（約 44 分鐘）。</span></figcaption>
+</figure>
+</div>
+<div class="media-grid">
+<figure><a href="../media/semicon-taiwan-2014-techxpot-1.jpg" rel="noopener" target="_blank"><img alt="TechXPOT 講台 — SEMICON Taiwan 2014，台北（2014 年 9 月 4 日）" decoding="async" loading="lazy" src="../media/semicon-taiwan-2014-techxpot-1.jpg"/></a><figcaption>TechXPOT 講台 — SEMICON Taiwan 2014，台北（2014 年 9 月 4 日）</figcaption></figure>
+<figure><a href="../media/semicon-taiwan-2014-techxpot-2.jpg" rel="noopener" target="_blank"><img alt="穿戴裝置與生命徵象感測 — TechXPOT，SEMICON Taiwan 2014（2014 年 9 月 4 日）" decoding="async" loading="lazy" src="../media/semicon-taiwan-2014-techxpot-2.jpg"/></a><figcaption>穿戴裝置與生命徵象感測 — TechXPOT，SEMICON Taiwan 2014（2014 年 9 月 4 日）</figcaption></figure>
+<figure><a href="../media/semicon-taiwan-2014-techxpot-3.jpg" rel="noopener" target="_blank"><img alt="皮膚上的感測 — TechXPOT，SEMICON Taiwan 2014（2014 年 9 月 4 日）" decoding="async" loading="lazy" src="../media/semicon-taiwan-2014-techxpot-3.jpg"/></a><figcaption>皮膚上的感測 — TechXPOT，SEMICON Taiwan 2014（2014 年 9 月 4 日）</figcaption></figure>
+<figure><a href="../media/semicon-taiwan-2014-lectern.jpg" rel="noopener" target="_blank"><img alt="於講台演講 — SEMICON Taiwan 2014（2014 年 9 月 4 日）" decoding="async" loading="lazy" src="../media/semicon-taiwan-2014-lectern.jpg"/></a><figcaption>於講台演講 — SEMICON Taiwan 2014（2014 年 9 月 4 日）</figcaption></figure>
+<figure><a href="../media/semicon-taiwan-2014-techxpot-4.jpg" rel="noopener" target="_blank"><img alt="腦波掃描穿戴裝置 — TechXPOT，SEMICON Taiwan 2014（2014 年 9 月 4 日）" decoding="async" loading="lazy" src="../media/semicon-taiwan-2014-techxpot-4.jpg"/></a><figcaption>腦波掃描穿戴裝置 — TechXPOT，SEMICON Taiwan 2014（2014 年 9 月 4 日）</figcaption></figure>
+<figure><a href="../media/semicon-taiwan-2014-demo.jpg" rel="noopener" target="_blank"><img alt="穿戴裝置現場示範 — SEMICON Taiwan 2014（2014 年 9 月 4 日）" decoding="async" loading="lazy" src="../media/semicon-taiwan-2014-demo.jpg"/></a><figcaption>穿戴裝置現場示範 — SEMICON Taiwan 2014（2014 年 9 月 4 日）</figcaption></figure>
+<figure><a href="../media/gsma-taipei-smart-cities-iot-1.jpg" rel="noopener" target="_blank"><img alt="GSMA 台北 — 智慧城市與物聯網" decoding="async" loading="lazy" src="../media/gsma-taipei-smart-cities-iot-1.jpg"/></a><figcaption>GSMA 台北 — 智慧城市與物聯網</figcaption></figure>
+<figure><a href="../media/gsma-taipei-smart-cities-iot-2.jpg" rel="noopener" target="_blank"><img alt="GSMA 台北 — 智慧城市與物聯網" decoding="async" loading="lazy" src="../media/gsma-taipei-smart-cities-iot-2.jpg"/></a><figcaption>GSMA 台北 — 智慧城市與物聯網</figcaption></figure>
+<figure><a href="../media/gsma-taipei-smart-cities-iot-3.jpg" rel="noopener" target="_blank"><img alt="於 GSMA 講台" decoding="async" loading="lazy" src="../media/gsma-taipei-smart-cities-iot-3.jpg"/></a><figcaption>於 GSMA 講台</figcaption></figure>
+<figure><a href="../media/iot-maturity-model-talk.jpg" rel="noopener" target="_blank"><img alt="介紹物聯網成熟度模型（IoTMM）" decoding="async" loading="lazy" src="../media/iot-maturity-model-talk.jpg"/></a><figcaption>介紹物聯網成熟度模型（IoTMM）</figcaption></figure>
+<figure><a href="../media/panel-discussion.jpg" rel="noopener" target="_blank"><img alt="座談討論" decoding="async" loading="lazy" src="../media/panel-discussion.jpg"/></a><figcaption>座談討論</figcaption></figure>
+</div>
 </div>
 </section>
 <section class="band" id="contact">
