@@ -7,7 +7,11 @@
  "paths": {
   "index.html": ""
  },
- "extra_css": ".masthead .wrap{justify-content:flex-start}.masthead .wordmark{margin-right:auto}.masthead .lang-switch{color:var(--ink);font-family:inherit}",
+ "extra_css": ".nav a,.menu-btn,.wordmark small{white-space:nowrap}@media (max-width:430px){.wordmark small{display:none}.masthead .wrap{gap:8px}.masthead .wordmark b{font-size:1.125rem}.masthead .menu-btn{font-size:14px;padding:8px}.masthead .lang-switch summary{padding:6px 8px}}.masthead .wrap{justify-content:flex-start}.masthead .wordmark{margin-right:auto}.masthead .lang-switch{color:var(--ink);font-family:inherit}",
+ "css": ".steps li::before{content:\"步驟 \" counter(step)}",
+ "links": {
+  "http://brucebateman.com": "https://www.brucebateman.com/zh/"
+ },
  "strings": {
   "Bateman Research": "Bateman Research｜技術前瞻研究",
   "Bateman Research helps boards, investors, governments and startups understand the technologies that will matter in 3 to 5 years, and what they mean for your business. Semiconductors, photonics, telecom, automotive, energy and more.": "Bateman Research 協助董事會、投資人、政府與新創公司掌握未來 3 到 5 年的關鍵技術，以及這些技術對您事業的意義。涵蓋半導體、光子、電信、汽車、能源等領域。",
@@ -134,6 +138,7 @@
   "Full session, May 2012: “Get efficient network connectivity with Dell PowerConnect” (about 44 minutes).": "完整場次，2012 年 5 月：「Get efficient network connectivity with Dell PowerConnect」（約 44 分鐘）。"
  },
  "script": {
+  "Technology foresight, M&A and investment due diligence, and position papers on technologies that will be prevalent in 3 to 5 years.": "技術前瞻、併購與投資盡職調查，以及針對未來 3 到 5 年將普及之技術的觀點報告。",
   "Please add your name, a valid email and a short message.": "請填寫姓名、有效的電子郵件和簡短訊息。",
   "This preview form is not connected yet, so nothing was sent.": "此預覽表單尚未連線，訊息並未送出。",
   "'Sending…'": "'傳送中…'",

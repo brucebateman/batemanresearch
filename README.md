@@ -26,13 +26,13 @@ to keep the address out of the page source, replace the email in the form's `dat
 Any static host works. For GitHub Pages: Settings → Pages → deploy from `main`, root folder.
 To serve it at www.batemanresearch.com, add a `CNAME` file containing the domain and point DNS at GitHub Pages.
 
-## 繁體中文版 (Traditional Chinese)
+## Translations: 繁體中文 and 日本語
 
-The Traditional Chinese (Taiwan) page is `zh/index.html`, linked by the EN / 中文 button at the top right.
-It is generated from the English page, so edit `index.html` first, then run:
+The Traditional Chinese (Taiwan) page is `zh/index.html` and the Japanese page is `ja/index.html`. Both are linked
+from the language menu at the top right. They are generated from the English page, so edit `index.html` first, then run:
 
     python3 zh_hant.py extract   # lists English text that has no translation yet
-    python3 zh_hant.py build     # rebuilds zh/index.html and refreshes the language button
+    python3 zh_hant.py build     # rebuilds zh/ and ja/ and refreshes the language menu
 
-Translations live in `zh-Hant.json` (`strings`: English → Chinese). Anything without a translation stays in English
-until it is added there.
+Requires `pip install beautifulsoup4 lxml`. Translations live in `zh-Hant.json` and `ja.json`
+(`strings`: English → translation). Anything without a translation stays in English until it is added there.
