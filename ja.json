@@ -1,5 +1,8 @@
 {
  "css": ".steps li::before{content:\"ステップ \" counter(step)}h1,h2,h3{word-break:auto-phrase}.hero .wrap>*,.section-head>*{min-width:0}@media (max-width:360px){.hero h1{font-size:1.75rem}h2{word-break:normal}.masthead .wordmark b{font-size:1rem}}",
+ "links": {
+  "http://brucebateman.com": "https://www.brucebateman.com/ja/"
+ },
  "strings": {
   "Bateman Research": "Bateman Research｜技術フォーサイト・リサーチ",
   "Bateman Research helps boards, investors, governments and startups understand the technologies that will matter in 3 to 5 years, and what they mean for your business. Semiconductors, photonics, telecom, automotive, energy and more.": "Bateman Researchは、取締役会、投資家、政府機関、スタートアップの皆さまに、3～5年後に重要となる技術と、それが事業にもたらす意味をお伝えします。対象は半導体、フォトニクス、通信、自動車、エネルギーなど。",
@@ -70,7 +73,7 @@
   "Most of our research clients are never mentioned while we work, so we do not bias the research or tip off an M&amp;A opportunity.": "調査中、ほとんどの場合、お客さまのお名前を明かすことはありません。調査結果に偏りが生じたり、M&amp;Aの動きが外部に察知されたりするのを防ぐためです。",
   "Book Bruce Bateman to speak.": "Bruce Batemanに講演を依頼する",
   "Keynotes and executive briefings on where semiconductors, photonics and emerging technology are heading, and what it means for business.": "半導体、フォトニクス、新興技術の行方と、それがビジネスに持つ意味をお伝えする基調講演とエグゼクティブ向けブリーフィング。",
-  "Visit the speaker site ↗": "講演サイト（英語）を見る ↗",
+  "Visit the speaker site ↗": "講演サイトを見る ↗",
   "Contact": "お問い合わせ",
   "Tell us about your decision.": "どのような意思決定をお考えか、お聞かせください。",
   "Share a little about your business and what you need to know. We will get back to you with ideas for a tailored engagement.": "事業の概要と、お知りになりたいことを簡単にお書きください。お客さまに合わせた進め方をご提案いたします。",
@@ -123,7 +126,7 @@
   "Dell Storage Forum 2012, India — Efficient Network Connectivity": "Dell Storage Forum 2012、インド — 効率的なネットワーク接続",
   "Full session, May 2012: “Get efficient network connectivity with Dell PowerConnect” (about 44 minutes).": "セッション全編、2012年5月：「Get efficient network connectivity with Dell PowerConnect」（約44分）。",
   "<b>bateman<span>research</span></b> <small aria-hidden=\"true\">01100010 01110010 01100101 01110011</small>": "<b>bateman<span>research</span></b> <small aria-hidden=\"true\">01100010 01110010 01100101 01110011</small>",
-  "<a href=\"http://brucebateman.com\" rel=\"noopener\" target=\"_blank\">brucebateman.com</a> · <a href=\"https://www.facebook.com/1540277052878230\" rel=\"noopener\" target=\"_blank\">Facebook</a>": "<a href=\"http://brucebateman.com\" rel=\"noopener\" target=\"_blank\">brucebateman.com</a> · <a href=\"https://www.facebook.com/1540277052878230\" rel=\"noopener\" target=\"_blank\">Facebook</a>"
+  "<a href=\"http://brucebateman.com\" rel=\"noopener\" target=\"_blank\">brucebateman.com</a> · <a href=\"https://www.facebook.com/1540277052878230\" rel=\"noopener\" target=\"_blank\">Facebook</a>": "<a href=\"https://www.brucebateman.com/ja/\" rel=\"noopener\" target=\"_blank\">brucebateman.com</a> · <a href=\"https://www.facebook.com/1540277052878230\" rel=\"noopener\" target=\"_blank\">Facebook</a>"
  },
  "script": {
   "Technology foresight, M&A and investment due diligence, and position papers on technologies that will be prevalent in 3 to 5 years.": "技術フォーサイト、M&Aおよび投資のデューデリジェンス、そして3～5年後に普及する技術に関するポジションペーパー。",
